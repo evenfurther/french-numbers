@@ -12,7 +12,7 @@ In your `Cargo.toml`, add:
 
 ``` ini
 [dependencies]
-french-numbers = "1.2.0"
+french-numbers = "1.3.0"
 ```
 
 You can then use the `french_number` function from the `french_numbers` crate to format any integer into the French representation:
